@@ -2,6 +2,13 @@
 
 These global properties are only evaluated during startup.
 
+Categories are
+* basic config, you should understand them
+* customization - might be handy
+* internal - you can boldly ignore
+* performance - might give you considerable more performance, but of course this needs testing efforts 
+* tuning - default values should be sufficient most of the times, but sometimes you need to tune here (timeout scenarios under special circumstances)
+
 | Property                                               | Category      | default     | Function                                                                                                                                                                                  | Hint                                                                                                                                                                                                                                                             |
 |--------------------------------------------------------|---------------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | esb0.timeGauge.threshold                               | basic config  | 250(ms)     | After an atomic action exceeded this threshold it will be logged as INFO                                                                                                                 | Raise the limit when you get too many log entries                                                                                                                                                                                                                |
