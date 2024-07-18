@@ -6,9 +6,10 @@ What is a message in this context?
 A message (internally named ESBMessage) not only consists of a message body (content you usually look at) but also meta data.
 The ESBMessage consists of body, header and variables.
 
-Why? Consider an incoming REST service call:
+Why?
+Consider an incoming REST service call:
 If it is a POST then not only the body has meaning but also the verb, (resource-) path, query parameters and HTTP headers.
-The HTTP headers are stored as headers in the ESBMessage other data is stored in variables (variable names are 'HttpMethod', 'appendHttpUrlPath' and 'QueryString')
+The HTTP headers are stored as headers in the ESBMessage other data is stored in variables (variable names are 'HttpMethod', 'appendHttpUrlPath' and 'QueryString').
 If it is GET request then body is even empty! The relevant data then only is transported in the headers and variables.
 
 The ESBMessage is an abstraction not only fitting to HTTP. E.g. in the case of JMS the headers and properties are stored in the metadata of the ESBMessage
@@ -34,6 +35,7 @@ To make an ESBMessage outgoing use the appropriate action. There are actions for
 * JDBC
 * SMTP
 * dump (to internal appserver logfile)
+* ICAP (Provided by extensibility mechanism through [esb0-utils](https://github.com/karalus/esb0-utils))
 
 # Categories of actions
 ## Validate
@@ -83,7 +85,7 @@ To make an ESBMessage outgoing use the appropriate action. There are actions for
 * 	admin
 * 	executeAction
 	
-What about the E and R in VETRO?
+## What about the E and R in VETRO?
 The E (enrichment) is made by using an operate action in the middle of the service flow (you might need to backup parts of the current ESBMessage in user variables)
 The R (route) is typically made with a branchOnVariable action that routes to different targets in the respective branches making the decision on a (computed) variable.
 
