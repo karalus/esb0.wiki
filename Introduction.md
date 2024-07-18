@@ -1,5 +1,7 @@
 # What does an ESB do?
 
+You heard that an ESB supports the VETRO(Validate, Extract, Transform, Route and Operate) pattern. But what does that mean?
+
 Simplified: It takes an incomming message and executes a series of actions against it.
 
 What is a message in this context?
