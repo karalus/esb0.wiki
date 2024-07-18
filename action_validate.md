@@ -6,7 +6,7 @@ Validates an XML against a schema. If not valid an exception is thrown interrupt
 Attributes:
 * **schemaURI**(required): A relative URI pointing to a schema artifact (WSDL or XSD) in the esb0 filesystem
 * **expression**(default="."): An XPath pointing to a node in the contextItem
-* **contextItem**: A variable containing the XML node to be validated
+* **contextItem**: A variable containing the XML node to be validated. If ommitted the ESBMessage body is the target.
 ***
 Elements:
 * **nsDecl**(0..n): Used for the expression XPath
