@@ -1,4 +1,4 @@
-# What does an esb do?
+# What does an ESB do?
 
 Simplified: It takes an incomming message and executes a series of actions against it.
 
