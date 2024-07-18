@@ -88,7 +88,8 @@ To make an ESBMessage outgoing use the appropriate action. There are actions for
 * 	executeAction
 	
 ## What about the E and R in VETRO?
-The E (enrichment) is made by using an operate action in the middle of the service flow (you might need to backup parts of the current ESBMessage in user variables)
+The E (enrichment) is made by using an operate action in the middle of the service flow (you might need to backup parts of the current ESBMessage in user variables).
+
 The R (route) is typically made with a branchOnVariable action that routes to different targets in the respective branches making the decision on a (computed) variable.
 
 # Dangerous actions
