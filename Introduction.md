@@ -39,7 +39,7 @@ To make an ESBMessage outgoing use the appropriate action. There are actions for
 
 # Categories of actions
 ## Validate
-* 	validate
+* [validate](https://github.com/karalus/esb0/wiki/action_validate)
 
 ## Transform (or alter ESBMessage in any regard)
 * 	update
